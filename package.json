@@ -1,6 +1,6 @@
 {
   "name": "@multiversx/sdk-wallet-connect-provider",
-  "version": "6.2.0",
+  "version": "6.2.1",
   "description": "Signing provider for dApps: WalletConnect",
   "main": "out/index.js",
   "types": "out/index.d.ts",
@@ -19,12 +19,12 @@
   "author": "MultiversX",
   "license": "MIT",
   "dependencies": {
-    "@walletconnect/sign-client": "2.26.0",
-    "@walletconnect/types": "2.26.0",
-    "@walletconnect/utils": "2.26.0"
+    "@walletconnect/sign-client": "2.26.1",
+    "@walletconnect/types": "2.26.1",
+    "@walletconnect/utils": "2.26.1"
   },
   "devDependencies": {
-    "@multiversx/sdk-core": "^16.0.0",
+    "@multiversx/sdk-core": "^16.1.0",
     "@types/node": "24.19.2",
     "typescript": "7.0.2"
   },
